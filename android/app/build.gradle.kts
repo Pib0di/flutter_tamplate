@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "io.github.pib0di.flutter_tamplate"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 34
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
